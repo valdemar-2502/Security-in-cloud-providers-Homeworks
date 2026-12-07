@@ -9,11 +9,38 @@
 
  - создать ключ в KMS;
  - с помощью ключа зашифровать содержимое бакета, созданного ранее.
+## Решение:
+![security](https://github.com/valdemar-2502/Security-in-cloud-providers-Homeworks/blob/main/screenshots/01.png)
+![security](https://github.com/valdemar-2502/Security-in-cloud-providers-Homeworks/blob/main/screenshots/02.png)
+![security](https://github.com/valdemar-2502/Security-in-cloud-providers-Homeworks/blob/main/screenshots/03.png)
+![security](https://github.com/valdemar-2502/Security-in-cloud-providers-Homeworks/blob/main/screenshots/04.png)
+![security](https://github.com/valdemar-2502/Security-in-cloud-providers-Homeworks/blob/main/screenshots/05.png)
+
+## Манифест:
+
+[kms.tf:](https://github.com/valdemar-2502/Security-in-cloud-providers-Homeworks/tree/main/ALB-Balancer/kms.tf)
+
+
 2. (Выполняется не в Terraform)* Создать статический сайт в Object Storage c собственным публичным адресом и сделать доступным по HTTPS:
 
  - создать сертификат;
  - создать статическую страницу в Object Storage и применить сертификат HTTPS;
  - в качестве результата предоставить скриншот на страницу с сертификатом в заголовке (замочек).
+
+## Решение:
+
+![security](https://github.com/valdemar-2502/Security-in-cloud-providers-Homeworks/blob/main/screenshots/06.png)
+![security](https://github.com/valdemar-2502/Security-in-cloud-providers-Homeworks/blob/main/screenshots/08.png)
+![security](https://github.com/valdemar-2502/Security-in-cloud-providers-Homeworks/blob/main/screenshots/10.png)
+![security](https://github.com/valdemar-2502/Security-in-cloud-providers-Homeworks/blob/main/screenshots/11.png)
+![security](https://github.com/valdemar-2502/Security-in-cloud-providers-Homeworks/blob/main/screenshots/09.png)
+
+
+## Манифесты:
+
+[Manifestos:](https://github.com/valdemar-2502/Security-in-cloud-providers-Homeworks/tree/main/ALB-Balancer)
+
+
 
 Полезные документы:
 
